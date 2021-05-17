@@ -55,10 +55,13 @@ The solution upon successful upload would expose the following EndPoints
            * **GET /response**
               returns a list of saved Mailgun responses from the DB
 
-           * **GET /response?id**
+           * **POST /response/id**
+              Body {"Id":"" }
               returns a specific Mailgun responses from the DB based on the Id which is the primary key.
+              
 
-           * **GET /response?event**
+           * **POST /response/event**
+              Body {"event":"" }
               returns a list of saved Mailgun responses from the DB based on the _mailgun event type i.e. - DELIVERED, OPENED, CLICKED, UNSUBSCRIBED_.
 
            * **POST /response**
